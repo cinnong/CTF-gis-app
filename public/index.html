@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CTF GIS Flags</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">CTF GIS</div>
+    <div class="status">Backend: <span id="status-badge">Checking...</span></div>
+  </header>
+  <main style="display: flex; gap: 16px; height: calc(100vh - 64px);">
+    <div id="map" aria-label="Flag map" style="flex: 1 1 0;"></div>
+    <aside id="custom-marker-list" style="width: 320px; background: #151c26; border-radius: 8px; padding: 16px; overflow-y: auto; color: #e6edf3;">
+      
+      <ul id="marker-list-ul" style="list-style:none; padding:0; margin:0;"></ul>
+    </aside>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+main {
+  height: calc(100vh - 64px);
+}
+
+#map {
+  height: 100%;
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background: linear-gradient(120deg, #111927, #0b1723 60%, #10223a);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.status {
+  font-size: 14px;
+  color: #9fb4cc;
+}
+
+.badge-ok {
+  color: #1bc47d;
+}
+
+.badge-fail {
+  color: #e55353;
+}
+
+.leaflet-container {
+  background: #0d1117;
+}
+
+.popup-body {
+  display: grid;
+  gap: 8px;
+  min-width: 220px;
+}
+
+.popup-body h3 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  color: #0f60ff;
+}
+
+.popup-body p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.popup-body input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #223347;
+  background: #0f172a;
+  color: #e6edf3;
+}
+
+.popup-body button {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #0f60ff, #4f46e5);
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.popup-body button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.alert-info {
+  background: rgba(79, 70, 229, 0.1);
+  border: 1px solid rgba(79, 70, 229, 0.3);
+  color: #cbd5ff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin: 8px 0;
+  font-size: 13px;
+}
